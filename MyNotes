@@ -1,0 +1,11 @@
+# DevOps
+## Docker parancsok
+**docker images** (image listázás)
+**docker ps** (konténer listázás)
+**docker ps -a** (összes konténer listázása)
+**docker pull nginx:1.29** (image létrehozása)
+**docker pull nginx** (legfrissebb létrehozása)
+**docker run nginx:1.29** (konténer indítása)
+**docker run -d nginx:1.29** (indítás háttérben)
+**docker logs 8c8324358739** (napló megtekintés)
+**docker run -d -p 9000:80 nginx:1.29** (Böngésző: localhost:9000)
